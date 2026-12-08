@@ -2,25 +2,43 @@
 <html lang="en">
 <head>
      <link rel="icon" type="image/x-icon" href="Assests/sausage.ico">
-
+ 
   <link rel="stylesheet" href="style.css">
   <style>
-    *{background-color: lightgray;}
-    </style>
-    <style>
+    body{
+      background-image: url('Assests/boy.avif') ;
+      background-repeat:repeat;
+    }
+    /* *{background-color: lightgray;} */
       table, th, td {
-        border: 1px solid black;
+       border: 1px solid black;
         border-collapse: collapse;
-        background-color: white;
+        background-color: lightgray;
       } 
-    </style>
+      .London {
+        color: red;
+        background-color: black;
+        text-align: center;
+      }
+      .Paris {
+        color: blue;
+        background-color: red;
+        text-align: center;
+      }
+      .Tokyo {
+        color: green;
+        background-color: blue;
+        text-align: center;
+      }     
+  </style>
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Full Stack</title>
 </head>
 <body>
   hello
-  <h1 style="color: blue; text-align: center;"> hello</h1>
+  <span>hello</span>
   <h2>hello</h2>
   <h3>hello</h3>
   <h4>hello</h4>
@@ -119,6 +137,136 @@ close to 5 million globally.
    </tr>
 </table>
 <marquee behavior="scroll" direction="left"><p style="color: black; font-size: 16px;">Surrounded by a 360-degree amphitheater of towering Himalayan peaks, it offers a dramatic, accessible mountain experience without requiring technical climbing skills.</p></marquee>
- 
+<h2>Table</h2>
+<table style="width:100%">
+  <tr>
+    <th>NO.</th>
+    <th>Full Name</th>
+    <th>Position</th>
+    <th>Salary</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Bill Gates</td>
+    <td>Founder Microsoft</td>
+    <td>$1000</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Steve Jobs</td>
+    <td>Founder Apple</td>
+    <td>$1200</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Mark Zuckerberg</td>
+    <td>Founder Facebook</td>
+    <td>$1500</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Elon Musk</td>
+    <td>Founder Tesla</td>
+    <td>$2000</td>
+  </tr> 
+</table>
+<h2>Unordered list</h2>
+<ul type="circle">
+  <li>Ice-cream</li>
+  <li>Momo</li>
+  <li>chowmein</li>
+</ul>
+<ol type="i">
+  <li>Ice-cream</li>
+  <li>Momo</li>
+  <li>chowmein</li>
+</ol>
+<p><span style="border: 2px solid black;">This is a simple paragraph.</span></p>
+<h2 class="London">London</h2>
+<h2 class="Paris">Paris</h2>
+<h2 class="Tokyo">Tokyo</h2>
+<iframe src="https://www.facebook.com" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+<form>
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname" value="Vision"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname" value="Bhattarai"><br>
+  <label for="Age">Age:</label><br>
+  <input type="number" id="Age" name="Age" value="25"><br>
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email" value="visionbhattarai6@gmail.com"><br><br>
+  <input type="submit" value="Submit">
+  </form>
+  <h2>SELECT BIKE</h2>
+  <form>
+    <label for="bikes">Choose a bike:</label>
+    <select name="bikes" id="bikes">
+      <option value="pulsar">Pulsar</option>
+      <option value="duke">Duke</option>
+      <option value="royal enfield">Royal Enfield</option>
+      <option value="yamaha">Yamaha</option>
+    </select>
+    <input type="submit">
+  </form>
+   <p style="color: blue; font-size: 16px;">This is called <span style=" color: black; border: 2px solid black;">humanity.</span></p>
+  <p><span style="border: 2px solid black;">Hello Boy</span> torres is a guy.</p>
+<div style="background-color: lightskyblue; border: 1px solid black; padding: 10px; width: 300px;margin: auto;">This is a simple webpage created using HTML and CSS.
+</div>
+<h2>Use javascript to change text</h2>
+<p>For example:hood family in the house</p>
+<p id="demo"></p>
+<script>
+document.getElementById("demo").innerHTML = "This is a girl";
+</script>
+<h2>Student Information</h2>
+<form>
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+  <label for="dateofbirth">Date of Birth(A.D)</label>:</label>
+  <input type="date" id="dateofbirth" name="dateofbirth" placeholder="Enter your DOB"><br><br>
+  <label for="age">Age:</label>
+  <input type="number" id="age" name="age" placeholder="Enter your age"><br><br>
+  <label for="gender">Gender:</label>
+  <input type="radio" id="male" name="gender">male
+  <input type="radio" id="female" name="gender">female
+  <input type="radio" id="other" name="gender">other<br><br>
+  <label for="phonenumber">Phone Number:</label>
+  <input type="tel" id="phonenumber" name="phonenumber" placeholder="Enter your phone number"><br><br>
+  <label for="address">Address:</label>
+  <textarea rows="1" cols="30" id="address" name="address" placeholder="Enter your address"></textarea><br><br>
+  <label for="course">Course:</label>
+  <select id="course" name="course">
+    <option value="bca">BCA</option>
+    <option value="bsccsit">Bsc.CSIT</option>
+    <option value="bba">BBA</option>
+  </select><br><br>
+  <label for="semester">Semester:</label>
+  <select id="semester" name="semester">
+    <option value="first">First</option>
+    <option value="second">Second</option>
+    <option value="third">Third</option>
+    <option value="fourth">Fourth</option>
+    <option value="fourth">Fourth</option>
+    <option value="fifth">Fifth</option>
+    <option value="sixth">Sixth</option>
+    <option value="seventh">Seventh</option>
+    <option value="eighth">Eighth</option>
+  </select><br><br>
+  <label for="checkbox">Favorite Sports:</label>
+  <input type="checkbox" id="Football" name="favouritesports" value="football">Football<br>   
+  <input type="checkbox" id="Cricket" name="favouritesports" value="cricket">Cricket<br>
+  <input type="checkbox" id="Basketball" name="favouritesports" value="basketball">Basketball<br>
+  <input type="checkbox" id="All" name="favouritesports" value="all">All<br><br>
+  <input type="submit" value="Submit Student Information"><br><br>
+</form>
+<form>
+  <label for="username">Username:</label>
+  <input type="text" id="username" name="username" placeholder="Enter your username"><br><br>
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" placeholder="Enter your password"><br><br>
+  <input type="submit" value="Login">
+</form>
 </body>
 </html>
