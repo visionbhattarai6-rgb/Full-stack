@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Get in touch with Vision Bhattarai.">
+  <title>Contact | Vision Bhattarai</title>
+  <link rel="icon" href="Assests/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="home.html">Vision<span>.</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="index.html">Portfolio</a>
+      <a href="list.html">Learning</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="page-heading">
+      <p class="eyebrow">CONTACT</p>
+      <h1>Let’s start a conversation.</h1>
+      <p class="intro">Have a question or want to share an idea? Send a message and I’ll get back to you.</p>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-copy">
+        <p class="eyebrow">SAY HELLO</p>
+        <h2>I’d love to hear from you.</h2>
+        <p>This portfolio is a work in progress. Feel free to get in touch about learning, projects, or anything else.</p>
+        <a class="email-link" href="mailto:visionbhattarai6@gmail.com">visionbhattarai6@gmail.com</a>
+        <p class="form-note">The form opens your default email app to send the message.</p>
+      </div>
+      <form class="contact-form" action="mailto:visionbhattarai6@gmail.com" method="post" enctype="text/plain">
+        <div class="form-field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="button button-primary" type="submit">Send message <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Vision Bhattarai</p>
+    <a href="home.html">Back to home <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
